@@ -49,5 +49,6 @@ int main(){
     else{
         std::cout<<"неизвестное действие!"<<std::endl;
     }
-    }
+    std::cout<<"\n";
+    } 
 }
